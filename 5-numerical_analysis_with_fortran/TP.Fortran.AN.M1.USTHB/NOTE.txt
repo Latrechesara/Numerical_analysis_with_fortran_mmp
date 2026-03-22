@@ -1,0 +1,5 @@
+Note:
+La commande "matmul" = produit matricielle.
+La commande "maxval" = La valeur maximale.
+Vous pouvez les remplacer par ce qu'on a vu dans le TP.
+
